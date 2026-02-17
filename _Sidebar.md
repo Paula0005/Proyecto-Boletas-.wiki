@@ -1,1 +1,1 @@
-[Requerimientos](rquerimientos)
+[Requerimientos](Requerimientos)
