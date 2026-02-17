@@ -1,5 +1,5 @@
 Proyecto Venta de boletas, los usuario pueden crear y ver eventos y asi mismo comprar boletas 
-| Nombres      | Correo                              | Rol            |
+| Nombres      | Correo                               | Rol            |
 |--------------|--------------------------------------|----------------|
 | Ing. Paula   | paulaa-caceresg@unilibre.edu.co      | Desarrollador1 |
 | Ing. Daniel  | joand-marinob@unilibre.edu.co        | Desarrollador2 |
