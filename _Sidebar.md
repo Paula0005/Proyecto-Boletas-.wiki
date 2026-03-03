@@ -1,3 +1,8 @@
 [Requerimientos](Requerimientos)
 
-[Prototipo](Prototipo)
+---
+
+Diseño:
+* [Prototipo](Prototipo)
+
+* [Diagrama de clases](Diagrama-de-clases)
