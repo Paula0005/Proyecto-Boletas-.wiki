@@ -1,9 +1,20 @@
 ## Historias de Usuario
 
-| ID | Como | Quiero | Para |
-|----|------|--------|------|
-| HU1 | Usuario del sistema | Crear un evento ingresando nombre, fecha, hora, lugar, patrocinador, número total de boletas y la cantidad de boletas por cada una de las tres secciones | Poder gestionar la venta de boletas para dicho evento |
-| HU2 | Usuario del sistema | Seleccionar un evento, elegir la zona y la cantidad de boletas que deseo comprar ingresando mi nombre y cédula | Reservar las boletas y posteriormente realizar el pago |
-| HU3 | Usuario del sistema | Registrar el pago de las boletas reservadas utilizando mi número de identificación y el método de pago (tarjeta o PSE) | Confirmar la compra y que las boletas queden asignadas a mi nombre |
-| HU4 | Usuario del sistema | Consultar el historial de mis compras de boletas | Verificar los eventos adquiridos, la cantidad de boletas, su ubicación, el valor pagado y el estado de la compra |
-| HU5 | Usuario del sistema | Visualizar la lista de eventos disponibles con su fecha, nombre y boletas disponibles por localidad | Elegir un evento y realizar la reserva de boletas |
+## Historias de Usuario
+
+| Código | Nombre | PU | Prioridad | Responsable |
+|------|------|------|------|------|
+| [HU001](HU001) | Crear evento | S | Alta | @Paula |
+| [HU002](HU002) | Definir secciones del evento | S | Alta | @Paula |
+| [HU003](HU003) | Ver eventos disponibles | S | Alta | @Paula |
+| [HU004](HU004) | Reservar boletas | M | Alta | @Paula |
+| [HU005](HU005) | Ingresar datos del comprador | S | Alta | @Paula |
+| [HU006](HU006) | Seleccionar método de pago | S | Media | @Paula |
+| [HU007](HU007) | Registrar pago de boletas | M | Alta | @Paula |
+| [HU008](HU008) | Validar máximo de boletas por usuario | S | Media | @Paula |
+| [HU009](HU009) | Cancelar reserva por no pago | M | Media | @Paula |
+| [HU010](HU010) | Ver historial de compras | M | Alta | @Paula |
+| [HU011](HU011) | Mostrar estado de compra | S | Media | @Paula |
+| [HU012](HU012) | Validar que no se vendan boletas después del evento | S | Alta | @Paula |
+
+PU = Talla de camisetas (XS, S, M, L)
