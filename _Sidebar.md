@@ -1,8 +1,8 @@
 Requerimientos:
 
-*[Requerimientos](Requerimientos)
+* [Requerimientos](Requerimientos)
 
-*[Historias de usuario](Historias-de-usuario)
+* [Historias de usuario](Historias-de-usuario)
 
 ---
 
