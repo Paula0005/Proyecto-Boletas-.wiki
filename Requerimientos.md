@@ -1,7 +1,7 @@
 | Código | Descripción | Rol | Usuario Funcional|
 |------|-------------|------|------|
-| RQ-01 | El usuario funcional debe poder crear un evento ingresando los datos: hora, nombre del evento, fecha, lugar, número total de boletas (máximo 10.000), patrocinador, valor de la boleta y número de boletos por cada sección (máximo 3 secciones). | Usuario Funcional | Usuario |
-| RQ-02 | El usuario funcional debe poder visualizar la lista de eventos disponibles mostrando la fecha del evento, nombre del evento y número de boletas disponibles por cada localidad. Desde esta lista debe poder acceder a la pantalla de reserva de boletas. | Usuario Funcional | Usuario |
+| RQ-01 | El usuario funcional debe poder crear un evento ingresando los datos: hora, nombre del evento, fecha, lugar, número total de boletas (máximo 10.000), patrocinador, valor de la boleta y número de boletos por cada sección (máximo 3 secciones). | @Usuario | Paula|
+| RQ-02 | El usuario funcional debe poder visualizar la lista de eventos disponibles mostrando la fecha del evento, nombre del evento y número de boletas disponibles por cada localidad. Desde esta lista debe poder acceder a la pantalla de reserva de boletas.Como usuario quiero comprar boletas para un evento, los datos requeridos son: nombre de evento, zona y numero de boletas. | Usuario Funcional | Usuario |
 | RQ-03 | El usuario funcional debe poder comprar boletas para un evento seleccionando el nombre del evento, la zona o localidad y el número de boletas que desea adquirir. | Usuario Funcional | Usuario |
 | RQ-04 | Al momento de realizar la compra, el sistema debe solicitar al usuario su nombre y número de cédula para registrar la reserva de las boletas. | Usuario Funcional | Usuario |
 | RQ-05 | El sistema debe permitir al usuario seleccionar el método de pago entre tarjeta de crédito, tarjeta débito o PSE al momento de realizar la compra. | Usuario Funcional | Usuario |
