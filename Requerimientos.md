@@ -1,4 +1,4 @@
-| Código | Descripción | Rol | Usuario |
+| Código | Descripción | Rol | Usuario Funcional|
 |------|-------------|------|------|
 | RQ-01 | El usuario funcional debe poder crear un evento ingresando los datos: hora, nombre del evento, fecha, lugar, número total de boletas (máximo 10.000), patrocinador, valor de la boleta y número de boletos por cada sección (máximo 3 secciones). | Usuario Funcional | Usuario |
 | RQ-02 | El usuario funcional debe poder visualizar la lista de eventos disponibles mostrando la fecha del evento, nombre del evento y número de boletas disponibles por cada localidad. Desde esta lista debe poder acceder a la pantalla de reserva de boletas. | Usuario Funcional | Usuario |
