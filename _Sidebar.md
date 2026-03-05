@@ -13,5 +13,5 @@ Diseño:
 
 ---
 
-Modelado:
+Version anterior:
 * [Casos de uso](Casos-de-uso)
