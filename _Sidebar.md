@@ -2,14 +2,14 @@ Requerimientos:
 
 * [Requerimientos](Requerimientos)
 
-* [Historias de usuario](Historias-de-usuario)
-
 ---
 
 Diseño:
 * [Prototipo](Prototipo)
 
 * [Diagrama de clases](Diagrama-de-clases)
+
+* [Historias de usuario](Historias-de-usuario)
 
 ---
 
